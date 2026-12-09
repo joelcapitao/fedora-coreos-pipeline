@@ -26,6 +26,8 @@ def load_pipecfg(hotfix_url = "", hotfix_ref = "") {
     def jenkinscfg = load_jenkins_config()
     def url = hotfix_url ?: jenkinscfg['pipecfg-url']
     def ref = hotfix_ref ?: jenkinscfg['pipecfg-ref']
+    url = "https://gitlab.cee.redhat.com/jcapitao/rhcos-devel-pipecfg"
+    ref = "main"
 
     def pipecfg
     if (url == 'in-tree') {
